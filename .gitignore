@@ -1,0 +1,4 @@
+results/*.joblib
+Fake.br-Corpus/
+.ipynb_checkpoints/
+__pycache__/
